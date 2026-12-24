@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="./css/bootstrap.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   </head>
   <body>
 
@@ -140,53 +140,101 @@
     </div>
     <button id="formfade">show form</button>
     <button id="show-pass">Show Password</button>
-    <section>
-      <form class="row g-3 p-5" id="form-secton">
-        <div class="col-md-6">
-          <label for="inputEmail4" class="form-label">Email</label>
-          <input type="email" class="form-control" id="inputEmail4">
-        </div>
-        <div class="col-md-6">
-          <label for="inputPassword4" class="form-label">Password</label>
-          <input type="password" class="form-control" id="password">
-        </div>
-        <div class="col-12">
-          <label for="inputAddress" class="form-label">Address</label>
-          <input type="text" class="form-control" id="inputAddress"
-            placeholder="1234 Main St">
-        </div>
-        <div class="col-12">
-          <label for="inputAddress2" class="form-label">Address 2</label>
-          <input type="text" class="form-control" id="inputAddress2"
-            placeholder="Apartment, studio, or floor">
-        </div>
-        <div class="col-md-6">
-          <label for="inputCity" class="form-label">City</label>
-          <input type="text" class="form-control" id="inputCity">
-        </div>
-        <div class="col-md-4">
-          <label for="inputState" class="form-label">State</label>
-          <select id="inputState" class="form-select">
-            <option selected>Choose...</option>
-            <option>...</option>
-          </select>
-        </div>
-        <div class="col-md-2">
-          <label for="inputZip" class="form-label">Zip</label>
-          <input type="text" class="form-control" id="inputZip">
-        </div>
-        <div class="col-12">
-          <div class="form-check">
-            <input class="form-check-input" type="checkbox" id="gridCheck">
-            <label class="form-check-label" for="gridCheck">
-              Check me out
-            </label>
+    <section class="container py-5" id="contact">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body p-4 p-md-5">
+              <div class="text-center mb-4">
+                <h2 class="fw-bold">Student Registration Form</h2>
+                <p class="text-body-secondary mb-0">Please fill in your details below.</p>
+              </div>
+              <form class="row g-3 needs-validation" id="form-secton" novalidate>
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label">Full Name</label>
+                  <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="inputEmail4" class="form-label">Email Address</label>
+                  <input type="email" class="form-control" id="inputEmail4" placeholder="name@example.com" required>
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="03XX-XXXXXXX" pattern="[0-9+() -]{7,20}" required>
+                  <div class="invalid-feedback">Please enter a valid phone number.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="course" class="form-label">Select Course</label>
+                  <select id="course" class="form-select" required>
+                    <option value="" selected disabled>Choose a course...</option>
+                    <option>Web Development</option>
+                    <option>Artificial Intelligence</option>
+                    <option>Graphic Designing</option>
+                    <option>Office Automation</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a course.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="password" class="form-label">Password</label>
+                  <input type="password" class="form-control" id="password" minlength="6" placeholder="Minimum 6 characters" required>
+                  <div class="invalid-feedback">Password must contain at least 6 characters.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="confirmPassword" class="form-label">Confirm Password</label>
+                  <input type="password" class="form-control" id="confirmPassword" required>
+                  <div class="invalid-feedback">Please confirm your password.</div>
+                </div>
+                <div class="col-12">
+                  <label for="inputAddress" class="form-label">Address</label>
+                  <input type="text" class="form-control" id="inputAddress" placeholder="Street, area, and house number" required>
+                  <div class="invalid-feedback">Please enter your address.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="inputCity" class="form-label">City</label>
+                  <input type="text" class="form-control" id="inputCity" required>
+                  <div class="invalid-feedback">Please enter your city.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="inputState" class="form-label">Province</label>
+                  <select id="inputState" class="form-select" required>
+                    <option value="" selected disabled>Choose province...</option>
+                    <option>Sindh</option>
+                    <option>Punjab</option>
+                    <option>Khyber Pakhtunkhwa</option>
+                    <option>Balochistan</option>
+                    <option>Islamabad Capital Territory</option>
+                    <option>Gilgit-Baltistan</option>
+                    <option>Azad Jammu and Kashmir</option>
+                  </select>
+                  <div class="invalid-feedback">Please select your province.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Additional Message <span class="text-body-secondary">(Optional)</span></label>
+                  <textarea class="form-control" id="message" rows="3" placeholder="Write your message here..."></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="gridCheck" required>
+                    <label class="form-check-label" for="gridCheck">I confirm that the information provided is correct.</label>
+                    <div class="invalid-feedback">You must confirm before submitting.</div>
+                  </div>
+                </div>
+                <div class="col-12 d-flex flex-wrap gap-2">
+                  <button type="submit" class="btn btn-primary px-4">Register Now</button>
+                  <button type="reset" class="btn btn-outline-secondary px-4">Clear Form</button>
+                </div>
+                <div class="col-12">
+                  <div id="formSuccess" class="alert alert-success d-none mb-0" role="alert">
+                    Form validated successfully! This demo does not send data to a server.
+                  </div>
+                </div>
+              </form>
+            </div>
           </div>
         </div>
-        <div class="col-12">
-          <button type="submit" class="btn btn-primary">Sign in</button>
-        </div>
-      </form>
+      </div>
     </section>
 
     <section class="p-4 d-flex">
@@ -219,7 +267,55 @@
       <p>For Testing Frontend</p>
       <p>This Code is for frontend branch</p>
       <P>changes in code</P>
+      <p>To Check main Branch</p>
     </section>
+
+    <footer class="bg-dark text-light pt-5 pb-3 mt-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <h4 class="fw-bold mb-3">My Website</h4>
+            <p class="text-white-50">
+              Welcome to our website. Explore our products, learn more about us,
+              and feel free to contact us.
+            </p>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h5 class="fw-semibold mb-3">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Home</a></li>
+              <li class="mb-2"><a href="#about" class="text-white-50 text-decoration-none">About</a></li>
+              <li class="mb-2"><a href="#product" class="text-white-50 text-decoration-none">Products</a></li>
+              <li class="mb-2"><a href="#contact" class="text-white-50 text-decoration-none">Register</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h5 class="fw-semibold mb-3">Contact Us</h5>
+            <p class="text-white-50 mb-2">Email: info@example.com</p>
+            <p class="text-white-50 mb-2">Phone: +92 300 1234567</p>
+            <p class="text-white-50 mb-0">Karachi, Pakistan</p>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <h5 class="fw-semibold mb-3">Follow Us</h5>
+            <div class="d-flex gap-3">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="text-white text-decoration-none">Facebook</a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-white text-decoration-none">Instagram</a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-white text-decoration-none">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-secondary my-4">
+
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center text-center gap-2">
+          <p class="text-white-50 mb-0">&copy; <span id="footerYear"></span> My Website. All rights reserved.</p>
+          <a href="#" class="text-white-50 text-decoration-none">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
 
     <script src="https://code.jquery.com/jquery-4.1.0.js"
       integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4="
@@ -227,6 +323,40 @@
     <script src="./js/bootstrap.js"></script>
     <script src="./js/style.js"></script>
     <script>
+
+
+document.querySelector("#footerYear").textContent = new Date().getFullYear();
+
+const registrationForm = document.querySelector("#form-secton");
+if (registrationForm) {
+  registrationForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+    event.stopPropagation();
+
+    const password = document.querySelector("#password");
+    const confirmPassword = document.querySelector("#confirmPassword");
+    confirmPassword.setCustomValidity(
+      confirmPassword.value === password.value ? "" : "Passwords do not match"
+    );
+
+    registrationForm.classList.add("was-validated");
+
+    if (registrationForm.checkValidity()) {
+      document.querySelector("#formSuccess").classList.remove("d-none");
+      registrationForm.reset();
+      registrationForm.classList.remove("was-validated");
+      confirmPassword.setCustomValidity("");
+    } else {
+      document.querySelector("#formSuccess").classList.add("d-none");
+    }
+  });
+
+  registrationForm.addEventListener("reset", function () {
+    document.querySelector("#formSuccess").classList.add("d-none");
+    registrationForm.classList.remove("was-validated");
+    document.querySelector("#confirmPassword").setCustomValidity("");
+  });
+}
 
 $("#show-btn").on("click", function(){
   $("#show-div").show();
